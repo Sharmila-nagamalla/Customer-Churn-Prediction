@@ -1,0 +1,25 @@
+artifact_path: file:///C:/Customer Churn Prediction/mlruns/1/models/m-6ae11d78d4ef41ab9e52d77b10ace9fd/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.12.0
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types:
+    - numpy.dtype
+    - sklearn.tree._tree.Tree
+mlflow_version: 3.18.0
+model_id: m-6ae11d78d4ef41ab9e52d77b10ace9fd
+model_size_bytes: 275865
+model_uuid: m-6ae11d78d4ef41ab9e52d77b10ace9fd
+prompts: null
+run_id: 1bb6afda464049779861024aa4a072c5
+utc_time_created: '2026-11-04 07:38:26.863229'

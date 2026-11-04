@@ -1,0 +1,67 @@
+schema: '2.0'
+stages:
+  preprocess:
+    cmd: python -m src.data.preprocess
+    deps:
+    - path: data/raw/WA_Fn-UseC_-Telco-Customer-Churn.csv
+      hash: md5
+      md5: 0f9de68e012bd3aed5fa7cdc9fc421af
+      size: 977501
+    - path: src/data/preprocess.py
+      hash: md5
+      md5: b0b8db2274486545dc1640df141514de
+      size: 3039
+    - path: src/utils/logger.py
+      hash: md5
+      md5: e256d10b29523bc4e9f013885a394fd7
+      size: 779
+    params:
+      params.yaml:
+        data.random_state: 42
+        data.test_size: 0.2
+    outs:
+    - path: data/processed/test.csv
+      hash: md5
+      md5: ac020a37d10b95fa0d00b6d748866378
+      size: 178930
+    - path: data/processed/train.csv
+      hash: md5
+      md5: fe26dee9f314acb62fa4c23bbf38009a
+      size: 713846
+  train:
+    cmd: python -m src.models.train
+    deps:
+    - path: data/processed/test.csv
+      hash: md5
+      md5: ac020a37d10b95fa0d00b6d748866378
+      size: 178930
+    - path: data/processed/train.csv
+      hash: md5
+      md5: fe26dee9f314acb62fa4c23bbf38009a
+      size: 713846
+    - path: src/features/build_features.py
+      hash: md5
+      md5: 63bf442039d3cd95795bace110d5e613
+      size: 1310
+    - path: src/models/evaluate.py
+      hash: md5
+      md5: 7257ae64638d7176144c792d0c5941e7
+      size: 961
+    - path: src/models/train.py
+      hash: md5
+      md5: c5b8ec99bec0cf47c698aa8c55fb2cc2
+      size: 3818
+    params:
+      params.yaml:
+        model.max_iter: 1000
+        model.n_estimators: 250
+        model.random_state: 42
+    outs:
+    - path: artifacts/model/model.joblib
+      hash: md5
+      md5: d53a39f9ff1d34d6481fb5bb95baaee4
+      size: 21464283
+    - path: reports/metrics.json
+      hash: md5
+      md5: 5261eac7fd984320a4fd437b1c04a3eb
+      size: 145

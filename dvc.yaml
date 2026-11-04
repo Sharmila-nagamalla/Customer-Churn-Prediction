@@ -1,0 +1,32 @@
+stages:
+
+  preprocess:
+    cmd: python -m src.data.preprocess
+    deps:
+      - src/data/preprocess.py
+      - src/utils/logger.py
+      - data/raw/WA_Fn-UseC_-Telco-Customer-Churn.csv
+    params:
+      - data.test_size
+      - data.random_state
+    outs:
+      - data/processed/train.csv
+      - data/processed/test.csv
+
+  train:
+    cmd: python -m src.models.train
+    deps:
+      - src/models/train.py
+      - src/models/evaluate.py
+      - src/features/build_features.py
+      - data/processed/train.csv
+      - data/processed/test.csv
+    params:
+      - model.random_state
+      - model.max_iter
+      - model.n_estimators
+    outs:
+      - artifacts/model/model.joblib
+    metrics:
+      - reports/metrics.json:
+          cache: false

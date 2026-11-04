@@ -1,0 +1,69 @@
+2026-11-04 11:44:55,403 - __main__ - INFO - Loading raw dataset
+2026-11-04 11:51:03,236 - __main__ - INFO - Loading raw dataset
+2026-11-04 12:09:58,965 - __main__ - INFO - Loading raw dataset
+2026-11-04 12:09:59,017 - __main__ - INFO - Dataset loaded successfully
+2026-11-04 12:09:59,017 - __main__ - INFO - Dataset shape: (7043, 21)
+2026-11-04 12:09:59,017 - __main__ - INFO - Starting data cleaning
+2026-11-04 12:09:59,084 - __main__ - INFO - Data cleaning completed
+2026-11-04 12:09:59,084 - __main__ - INFO - Cleaned dataset shape: (7043, 20)
+2026-11-04 12:09:59,084 - __main__ - INFO - Splitting dataset
+2026-11-04 12:09:59,388 - __main__ - INFO - Training and testing datasets saved
+2026-11-04 12:09:59,388 - __main__ - INFO - Training shape: (5634, 20)
+2026-11-04 12:09:59,388 - __main__ - INFO - Testing shape: (1409, 20)
+2026-11-04 12:12:06,633 - __main__ - INFO - Training Logistic Regression
+2026-11-04 12:19:38,949 - src.data.preprocess - INFO - Starting data cleaning
+2026-11-04 12:19:38,985 - src.data.preprocess - INFO - Data cleaning completed
+2026-11-04 12:19:38,985 - src.data.preprocess - INFO - Cleaned dataset shape: (3, 6)
+2026-11-04 12:21:46,929 - src.data.preprocess - INFO - Starting data cleaning
+2026-11-04 12:21:46,942 - src.data.preprocess - INFO - Data cleaning completed
+2026-11-04 12:21:46,942 - src.data.preprocess - INFO - Cleaned dataset shape: (3, 6)
+2026-11-04 12:21:46,944 - src.data.preprocess - INFO - Starting data cleaning
+2026-11-04 12:21:46,951 - src.data.preprocess - INFO - Data cleaning completed
+2026-11-04 12:21:46,951 - src.data.preprocess - INFO - Cleaned dataset shape: (3, 6)
+2026-11-04 12:24:28,799 - src.data.preprocess - INFO - Starting data cleaning
+2026-11-04 12:24:28,805 - src.data.preprocess - INFO - Data cleaning completed
+2026-11-04 12:24:28,805 - src.data.preprocess - INFO - Cleaned dataset shape: (3, 6)
+2026-11-04 12:24:28,816 - src.data.preprocess - INFO - Starting data cleaning
+2026-11-04 12:24:28,826 - src.data.preprocess - INFO - Data cleaning completed
+2026-11-04 12:24:28,827 - src.data.preprocess - INFO - Cleaned dataset shape: (3, 6)
+2026-11-04 12:34:21,086 - __main__ - INFO - Loading raw dataset
+2026-11-04 12:34:21,119 - __main__ - INFO - Dataset loaded successfully
+2026-11-04 12:34:21,119 - __main__ - INFO - Dataset shape: (7043, 21)
+2026-11-04 12:34:21,119 - __main__ - INFO - Starting data cleaning
+2026-11-04 12:34:21,169 - __main__ - INFO - Data cleaning completed
+2026-11-04 12:34:21,169 - __main__ - INFO - Cleaned dataset shape: (7043, 20)
+2026-11-04 12:34:21,169 - __main__ - INFO - Splitting dataset
+2026-11-04 12:34:21,370 - __main__ - INFO - Training and testing datasets saved
+2026-11-04 12:34:21,370 - __main__ - INFO - Training shape: (5634, 20)
+2026-11-04 12:34:21,370 - __main__ - INFO - Testing shape: (1409, 20)
+2026-11-04 12:34:31,980 - __main__ - INFO - Training Logistic Regression
+2026-11-04 12:38:04,560 - __main__ - INFO - Training Logistic Regression
+2026-11-04 12:38:19,393 - __main__ - INFO - Training Decision Tree
+2026-11-04 12:41:07,621 - __main__ - INFO - Training Logistic Regression
+2026-11-04 12:41:20,157 - __main__ - INFO - Training Decision Tree
+2026-11-04 12:41:29,738 - __main__ - INFO - Training Random Forest
+2026-11-04 12:41:42,040 - __main__ - INFO - Best model: Random Forest
+2026-11-04 12:41:42,040 - __main__ - INFO - Best F1-score: 0.6188
+2026-11-04 12:41:42,041 - __main__ - INFO - Best model saved successfully
+2026-11-04 13:08:08,309 - __main__ - INFO - Loading raw dataset
+2026-11-04 13:08:08,365 - __main__ - INFO - Dataset loaded successfully
+2026-11-04 13:08:08,365 - __main__ - INFO - Dataset shape: (7043, 21)
+2026-11-04 13:08:08,365 - __main__ - INFO - Starting data cleaning
+2026-11-04 13:08:08,441 - __main__ - INFO - Data cleaning completed
+2026-11-04 13:08:08,441 - __main__ - INFO - Cleaned dataset shape: (7043, 20)
+2026-11-04 13:08:08,442 - __main__ - INFO - Splitting dataset
+2026-11-04 13:08:08,638 - __main__ - INFO - Training and testing datasets saved
+2026-11-04 13:08:08,638 - __main__ - INFO - Training shape: (5634, 20)
+2026-11-04 13:08:08,638 - __main__ - INFO - Testing shape: (1409, 20)
+2026-11-04 13:08:25,764 - __main__ - INFO - Training Logistic Regression
+2026-11-04 13:08:39,546 - __main__ - INFO - Training Decision Tree
+2026-11-04 13:08:49,310 - __main__ - INFO - Training Random Forest
+2026-11-04 13:09:02,346 - __main__ - INFO - Best model: Random Forest
+2026-11-04 13:09:02,346 - __main__ - INFO - Best F1-score: 0.6188
+2026-11-04 13:09:02,346 - __main__ - INFO - Best model saved successfully
+2026-11-04 13:09:29,398 - src.data.preprocess - INFO - Starting data cleaning
+2026-11-04 13:09:29,413 - src.data.preprocess - INFO - Data cleaning completed
+2026-11-04 13:09:29,413 - src.data.preprocess - INFO - Cleaned dataset shape: (3, 6)
+2026-11-04 13:09:29,416 - src.data.preprocess - INFO - Starting data cleaning
+2026-11-04 13:09:29,425 - src.data.preprocess - INFO - Data cleaning completed
+2026-11-04 13:09:29,426 - src.data.preprocess - INFO - Cleaned dataset shape: (3, 6)
